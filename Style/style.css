@@ -1,0 +1,31 @@
+    .Header {
+        background-color: #949594;
+        padding: 20px;
+        text-align: center;
+        color: rgb(41, 40, 40);
+        font-family: Roboto, sans-serif;
+    }
+    .body {
+        background-color: #D9D9D9;
+        padding: 30px;
+        text-align: left;
+        color: rgb(41, 40, 40);
+        strong {
+            font-weight: bold;
+            font-size: 25px;
+        }
+        font-family: Roboto, sans-serif;
+    }
+    .buttons{
+    background-color: #4c120e;
+        color: rgb(255, 255, 255);
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-decoration: none; /* quita el subrayado */
+        font-size: 16px;
+        display: inline-block;
+        margin: 10px 2px;
+        
+
+
+    }
